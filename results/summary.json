@@ -1,0 +1,420 @@
+{
+  "twin_linearisation_max_error_pu": 0.0012095919657694187,
+  "scheduling": {
+    "uncontrolled": {
+      "energy_cost_eur": 53.44540264909693,
+      "peak_import_kw": 102.78541155618854,
+      "min_voltage_pu": 0.9445220716377901,
+      "hours_below_vmin": 1,
+      "max_line_loading": 1.1420601284020948,
+      "hours_overloaded": 1
+    },
+    "price_only": {
+      "energy_cost_eur": 42.74634198008418,
+      "peak_import_kw": 101.78931832720784,
+      "min_voltage_pu": 0.9265172004255069,
+      "hours_below_vmin": 2,
+      "max_line_loading": 1.130992425857865,
+      "hours_overloaded": 2
+    },
+    "grid_aware": {
+      "energy_cost_eur": 42.87151616676315,
+      "peak_import_kw": 80.63602788924814,
+      "min_voltage_pu": 0.95,
+      "hours_below_vmin": 0,
+      "max_line_loading": 0.8959558654360904,
+      "hours_overloaded": 0
+    }
+  },
+  "ev_penetration": [
+    {
+      "n_ev": 4,
+      "uncontrolled": {
+        "energy_cost_eur": 47.84145243195662,
+        "min_voltage_pu": 0.9565061050164876,
+        "max_line_loading": 0.9137696690730146
+      },
+      "price_only": {
+        "energy_cost_eur": 40.03138950638011,
+        "min_voltage_pu": 0.9481335031579835,
+        "max_line_loading": 0.8021035369689758
+      },
+      "grid_aware": {
+        "energy_cost_eur": 40.03924439350284,
+        "min_voltage_pu": 0.95,
+        "max_line_loading": 0.7832067913760218
+      }
+    },
+    {
+      "n_ev": 8,
+      "uncontrolled": {
+        "energy_cost_eur": 53.44540264909693,
+        "min_voltage_pu": 0.9445220716377901,
+        "max_line_loading": 1.1420601284020948
+      },
+      "price_only": {
+        "energy_cost_eur": 42.74634198008418,
+        "min_voltage_pu": 0.9265172004255069,
+        "max_line_loading": 1.130992425857865
+      },
+      "grid_aware": {
+        "energy_cost_eur": 42.87151616676315,
+        "min_voltage_pu": 0.95,
+        "max_line_loading": 0.8959558654360904
+      }
+    },
+    {
+      "n_ev": 12,
+      "uncontrolled": {
+        "energy_cost_eur": 60.99899511454233,
+        "min_voltage_pu": 0.9368589850017808,
+        "max_line_loading": 1.3609361801998823
+      },
+      "price_only": {
+        "energy_cost_eur": 46.47404033067286,
+        "min_voltage_pu": 0.9142281651022862,
+        "max_line_loading": 1.4598813147467538
+      },
+      "grid_aware": {
+        "energy_cost_eur": 46.75019421680618,
+        "min_voltage_pu": 0.95,
+        "max_line_loading": 1.0
+      }
+    },
+    {
+      "n_ev": 16,
+      "uncontrolled": {
+        "energy_cost_eur": 68.8666022233833,
+        "min_voltage_pu": 0.9202532787390366,
+        "max_line_loading": 1.5671463970016464
+      },
+      "price_only": {
+        "energy_cost_eur": 50.34910121161728,
+        "min_voltage_pu": 0.8979608724608699,
+        "max_line_loading": 1.7887702036356425
+      },
+      "grid_aware": {
+        "energy_cost_eur": 51.022898671875325,
+        "min_voltage_pu": 0.95,
+        "max_line_loading": 1.0
+      }
+    }
+  ],
+  "anomaly_detection": {
+    "noise_0.0005_pu": {
+      "trials": 1000,
+      "trials_with_anomaly": 473,
+      "precision": 1.0,
+      "recall": 1.0,
+      "false_alarm_rate": 0.0,
+      "right_bus_when_flagged": 0.8456659619450317,
+      "right_or_adjacent_bus": 0.9809725158562368,
+      "mean_abs_error_kw": 0.1187537419355043
+    },
+    "noise_0.001_pu": {
+      "trials": 1000,
+      "trials_with_anomaly": 473,
+      "precision": 1.0,
+      "recall": 0.9809725158562368,
+      "false_alarm_rate": 0.0,
+      "right_bus_when_flagged": 0.6293103448275862,
+      "right_or_adjacent_bus": 0.9073275862068966,
+      "mean_abs_error_kw": 0.24740794793927162
+    },
+    "noise_0.002_pu": {
+      "trials": 1000,
+      "trials_with_anomaly": 473,
+      "precision": 1.0,
+      "recall": 0.8752642706131079,
+      "false_alarm_rate": 0.0,
+      "right_bus_when_flagged": 0.4106280193236715,
+      "right_or_adjacent_bus": 0.748792270531401,
+      "mean_abs_error_kw": 0.5056684150732871
+    }
+  },
+  "flex_allocation": {
+    "weak_bus": 8,
+    "assets": [
+      {
+        "name": "EV smart charging #1",
+        "bus": 10,
+        "pmax_kw": 6.718568672741056,
+        "var_eur_kwh": 0.0408194704787239,
+        "fixed_eur": 1.6132221084228233,
+        "hours": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "name": "Heat pump pre-heat #2",
+        "bus": 7,
+        "pmax_kw": 3.375924287040327,
+        "var_eur_kwh": 0.09320817847288708,
+        "fixed_eur": 1.042654310306872,
+        "hours": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "name": "Home battery #3",
+        "bus": 11,
+        "pmax_kw": 5.087249982930846,
+        "var_eur_kwh": 0.14088347634181286,
+        "fixed_eur": 3.379024264945839,
+        "hours": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "name": "Bakery oven shift #4",
+        "bus": 8,
+        "pmax_kw": 12.016431001020889,
+        "var_eur_kwh": 0.22859234212700558,
+        "fixed_eur": 20.335855753054645,
+        "hours": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "name": "School building HVAC #5",
+        "bus": 9,
+        "pmax_kw": 17.405244964820472,
+        "var_eur_kwh": 0.11452715689399547,
+        "fixed_eur": 40.66337952398547,
+        "hours": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "name": "Community battery #6",
+        "bus": 8,
+        "pmax_kw": 27.59654268644862,
+        "var_eur_kwh": 0.0581444933087438,
+        "fixed_eur": 8.113278684581854,
+        "hours": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "name": "EV smart charging #7",
+        "bus": 0,
+        "pmax_kw": 7.905048267493146,
+        "var_eur_kwh": 0.052943790231485,
+        "fixed_eur": 2.092308089185003,
+        "hours": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "name": "Heat pump pre-heat #8",
+        "bus": 1,
+        "pmax_kw": 2.86041306511426,
+        "var_eur_kwh": 0.09591071794525476,
+        "fixed_eur": 1.192334135510492,
+        "hours": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "name": "Home battery #9",
+        "bus": 4,
+        "pmax_kw": 5.300918552535633,
+        "var_eur_kwh": 0.12904544306740512,
+        "fixed_eur": 2.8667057087749246,
+        "hours": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "name": "Bakery oven shift #10",
+        "bus": 8,
+        "pmax_kw": 12.810579030134468,
+        "var_eur_kwh": 0.21771906721552653,
+        "fixed_eur": 25.25354322475726,
+        "hours": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "name": "School building HVAC #11",
+        "bus": 4,
+        "pmax_kw": 19.88668287065431,
+        "var_eur_kwh": 0.11557951337396002,
+        "fixed_eur": 46.94469625529999,
+        "hours": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "name": "Community battery #12",
+        "bus": 3,
+        "pmax_kw": 28.29354236050884,
+        "var_eur_kwh": 0.06171671593751425,
+        "fixed_eur": 9.287477564303769,
+        "hours": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      }
+    ],
+    "sensitivity_per_kw": [
+      0.0007137266310025822,
+      0.0020831689256535064,
+      0.0007137266310025822,
+      0.0007137266310025822,
+      0.0007137266310025822,
+      0.0007137266310025822,
+      0.0002764354024785745,
+      0.0005088098081302389,
+      0.0012133023759700384,
+      0.0007137266310025822,
+      0.0012133023759700384,
+      0.0009157099472660058
+    ],
+    "results": [
+      {
+        "v_target": 0.95,
+        "merit_order": {
+          "total_eur": 3.1618724057816388,
+          "variable_eur": 0.5059959870519433,
+          "fixed_eur": 2.6558764187296955,
+          "assets_used": 2,
+          "energy_kwh": 8.063202964363231
+        },
+        "optimal": {
+          "total_eur": 3.1618724057816388,
+          "variable_eur": 0.5059959870519433,
+          "fixed_eur": 2.6558764187296955,
+          "assets_used": 2,
+          "energy_kwh": 8.063202964363231
+        },
+        "saving_pct": 0.0
+      },
+      {
+        "v_target": 0.955,
+        "merit_order": {
+          "total_eur": 13.437282126641984,
+          "variable_eur": 1.4939281436085188,
+          "fixed_eur": 11.943353983033465,
+          "assets_used": 3,
+          "energy_kwh": 23.418348036515077
+        },
+        "optimal": {
+          "total_eur": 9.56341409929888,
+          "variable_eur": 1.9485238826092575,
+          "fixed_eur": 7.614890216689623,
+          "assets_used": 4,
+          "energy_kwh": 25.846420716911993
+        },
+        "saving_pct": 28.8292527524031
+      },
+      {
+        "v_target": 0.96,
+        "merit_order": {
+          "total_eur": 14.749821676689773,
+          "variable_eur": 2.806467693656309,
+          "fixed_eur": 11.943353983033465,
+          "assets_used": 3,
+          "energy_kwh": 46.2353812708673
+        },
+        "optimal": {
+          "total_eur": 13.234476224431772,
+          "variable_eur": 2.90434434982113,
+          "fixed_eur": 10.330131874610641,
+          "assets_used": 2,
+          "energy_kwh": 43.27147597505734
+        },
+        "saving_pct": 10.273652695427593
+      },
+      {
+        "v_target": 0.965,
+        "merit_order": {
+          "total_eur": 24.660070336509534,
+          "variable_eur": 4.603437668894217,
+          "fixed_eur": 20.056632667615318,
+          "assets_used": 4,
+          "energy_kwh": 75.97609659139329
+        },
+        "optimal": {
+          "total_eur": 17.885391717058845,
+          "variable_eur": 4.7497035985148885,
+          "fixed_eur": 13.135688118543957,
+          "assets_used": 4,
+          "energy_kwh": 76.7471977068318
+        },
+        "saving_pct": 27.472259920608156
+      }
+    ]
+  }
+}
